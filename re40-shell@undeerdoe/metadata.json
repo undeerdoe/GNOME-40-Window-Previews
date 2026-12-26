@@ -1,6 +1,0 @@
-{
-  "uuid": "re40-shell@undeerdoe",
-  "name": "RE40-Shell",
-  "description": "Reverts fcc80407e so overview window previews stay padded inside the workspace allocation",
-  "shell-version": ["48", "49", "50", "51"]
-}
