@@ -1,0 +1,6 @@
+{
+  "uuid": "gnome40-previews@local",
+  "name": "GNOME 40.0 Window Previews",
+  "description": "Reverts fcc80407e so overview window previews stay padded inside the workspace allocation",
+  "shell-version": ["48", "49", "50", "51"]
+}
